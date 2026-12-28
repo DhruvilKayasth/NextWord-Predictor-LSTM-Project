@@ -206,3 +206,7 @@ Information Technology Engineering Student | Software Engineer | AI/ML Enthusias
 ⭐ If you find this project interesting, consider giving it a star!
 
 **Built with Python, Deep Learning, NLP, TensorFlow, Keras, and Streamlit.**
+
+## 🌐 Live Demo
+
+**Try the Application:** [https://nextword-predictor-07.streamlit.app/]
