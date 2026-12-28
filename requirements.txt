@@ -1,0 +1,5 @@
+streamlit>=1.50
+tensorflow==2.22.1
+keras==3.16.0
+numpy
+h5py
